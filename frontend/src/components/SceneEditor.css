@@ -1,0 +1,83 @@
+.scene-editor {
+  border: 1px solid #2b3345;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.scene-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.75rem;
+  border-bottom: 1px solid #2b3345;
+  background: #0b111d;
+}
+
+.scene-main {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-height: 520px;
+}
+
+.scene-canvas {
+  min-height: 520px;
+  position: relative;
+}
+
+.scene-context-menu {
+  position: absolute;
+  z-index: 5;
+  display: grid;
+  gap: 0.4rem;
+  padding: 0.5rem;
+  border-radius: 10px;
+  border: 1px solid #2b3345;
+  background: rgba(11, 17, 29, 0.92);
+  backdrop-filter: blur(6px);
+}
+
+.scene-context-menu button {
+  width: 120px;
+}
+
+.object-panel {
+  border-top: 1px solid #2b3345;
+  background: #0d1320;
+  max-height: 220px;
+  overflow: auto;
+}
+
+.object-panel.collapsed {
+  max-height: 46px;
+}
+
+.object-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid #2b3345;
+  background: #0b111d;
+}
+
+.object-panel-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.6rem 0.75rem 0.75rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.obj-btn {
+  width: 100%;
+  text-align: left;
+}
+
+.obj-btn.active {
+  border-color: #91a8dd;
+}
+
+.hidden-file {
+  display: none;
+}
